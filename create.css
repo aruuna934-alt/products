@@ -1,0 +1,24 @@
+.content{
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 2px 4px 6px rgba(0, 0, 0, 0.56);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.content input{
+    height: 28px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#create{
+height: 30px;
+background-color: green;
+font-size: 22px;
+color: aliceblue;
+border: none;
+border-radius: 12px;
+}
